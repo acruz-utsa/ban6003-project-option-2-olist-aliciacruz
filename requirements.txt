@@ -2,8 +2,12 @@ pandas
 numpy
 matplotlib
 seaborn
-scikit-learn
 nbconvert
 ipykernel
 python-dotenv
+sqlalchemy
+psycopg2-binary
+psycopg[binary]
 setuptools<81
+nycflights13
+duckdb
