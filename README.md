@@ -1,80 +1,26 @@
-# BAN 6003 Final Project Option 2: Olist E-Commerce Orders
+# Olist E-Commerce: What factors contribute to review scores?
 
-**BAN 6003: Data Management and Analytics Integration**  
-**Final Project GitHub Template**
+BAN 6003: Data Management and Analytics Integration - Final Project
+Alicia Cruz - Fall 2026
 
-This repository contains the project starter notebook, curated data files, environment files, and output folders for the Olist E-Commerce final project option.
-
-Detailed project instructions, milestone requirements, due dates, rubric, report guide, and presentation guide are provided in Canvas/LMS.
-
-## Start Here
-
-Open:
-
-```bash
-notebooks/olist_project_starter.ipynb
-```
-
-The notebook includes starter sections for:
-
-- loading the data
-- basic data profiling
-- Milestone 1
-- Milestone 2
-- Milestone 3
-- final interpretation, ethics, and recommendations
-
-The starter notebook is not a finished project. Replace placeholders, add your own code, explain your decisions, and build your own final report.
+## Business question
+Review score is a common indicator of customer satisfaction with the buying experience and the product purchased, so this analysis aims to identify factors that contribute to review score. Linear regression was used to identify associations between several order-related variables and the review score The primary finding shows that, overall, a delivered order has a strong positive association with review score, suggesting that customers are more or less happy with their orders. While this should be taken with a grain of salt, certain product categories and having multiple products in an order have negative associations with review score, which provides not causal information but avenues for future research. The main limitation of this analysis is that the regression did not have strong explanatory power, only accounting for about 22% of the variation in review score.
 
 ## Data
+/ data / customers.csv
+/ data / order_items.csv
+/ data / order_payments.csv
+/ data / order_reviews.csv
+/ data / orders.csv
+/ data / product_category_name_translation.csv
+/ data / products.csv
 
-The curated CSV files are in:
+## How to run
+1. Install packages: python -m pip install -r requirements.txt
+2. Open notebooks/olist_project_starter.ipynb and choose Restart & Run All.
+3. The notebook saves outputs/olist_final_abt.csv and outputs/olist_data_dictionary.csv.
 
-```bash
-data/
-```
-
-This option uses e-commerce orders, customers, order items, payments, products, sellers, reviews, delivery dates, and geography-related fields. A common final ABT is one row per order.
-
-Important: `order_items.csv`, `order_payments.csv`, and `order_reviews.csv` may have multiple rows per order. Aggregate lower-level tables by `order_id` before merging them into an order-level ABT.
-
-## Working Environment
-
-Recommended path:
-
-1. Create your own repository from this template.
-2. Open the repository in GitHub Codespaces.
-3. Wait for dependencies to install automatically.
-4. Open the starter notebook.
-5. Run cells from top to bottom.
-
-Local path:
-
-```bash
-conda activate base
-python -m pip install -r requirements.txt
-code .
-```
-
-## Expected Repository Organization
-
-Use the existing folders:
-
-- `notebooks/`: your project notebook
-- `data/`: provided data files
-- `outputs/`: final ABT, data dictionary, model metrics, or exported outputs
-- `reports/`: HTML report or other final report files
-
-## Final Submission
-
-Submit your GitHub repository link through Canvas.
-
-Your final repository should include:
-
-- final notebook `.ipynb`
-- HTML report exported from the notebook
-- final ABT, if required
-- data dictionary
-- presentation or recording, according to Canvas instructions
-
-If your repository is private, make sure the instructor has access before submitting the link.
+## Files
+- notebooks/olist_project_starter.ipynb.ipynb - final report notebook
+- outputs/olist_final_abt.csv - final ABT (one row per order)
+- outputs/olist_data_dictionary.csv - one row per ABT column
