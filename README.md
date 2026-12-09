@@ -1,6 +1,6 @@
 # Olist E-Commerce: What factors contribute to review scores?
 
-BAN 6003: Data Management and Analytics Integration - Final Project
+BAN 6003: Data Management and Analytics Integration - Final Project     
 Alicia Cruz - Fall 2026
 
 ## Business question
