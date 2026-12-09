@@ -3,7 +3,7 @@ order_id,string/object,Unique identifier for an order; the ABT row key.,Orders (
 order_status,categorical string/object,The status of the order at the time the dataset was obtained.,Orders (`olist_orders_dataset.csv`),n/a,transformed into dummy columns.
 order_purchase_timestamp,datetime64[ns],Timestamp when the order was placed.,Orders (`olist_orders_dataset.csv`),Parsed as a datetime.,n/a
 order_delivered_customer_date,datetime64[ns],Timestamp when the customer received the order.,Orders (`olist_orders_dataset.csv`),Parsed as a datetime.,Missing if order was not delivered
-order_estimated_delivery_date,datetime64[ns],Estimated delivery date for the order,Orders (`olist_orders_dataset.csv`),Parsed as a datetime,Missing if order was canceled
+order_estimated_delivery_date,datetime64[ns],Estimated delivery date for the order,Orders (`olist_orders_dataset.csv`),Parsed as a datetime,0 if order was canceled
 order_item_count,int64,Number of item rows in the order.,Order Items (`olist_order_items_dataset.csv`),Count `order_item_id` values by order; fill missing counts with zero.,"Counts item rows, not distinct product types."
 total_purchase_amount,float64,Sum of item prices for the order.,Order Items (`olist_order_items_dataset.csv`),Sum `price` by order; fill missing totals with zero.,Excludes freight charges; not necessarily the total amount paid.
 used_payment_plan,boolean indicator,Whether any payment for the order used more than one installment.,Order Payments (`olist_order_payments_dataset.csv`),Check whether `payment_installments > 1`,Does not retain the exact installment count; missing payment records remain unknown.
